@@ -1,10 +1,4 @@
-#COMANDOS DO REACT NATIVE
-
-
-npx create-expo-app@3 fokus
-->criar um app react native com o nome fokus, na versão 3.
-
-
+============ ATALHOS VS-CODE ============
 
 📄 CTRL + C => Copia (a seleção ou a linha) 
 📄 CTRL + X => Recorta 
@@ -19,3 +13,16 @@ npx create-expo-app@3 fokus
 📄 CTRL + F = Pesquisa o caracter/palavra informado
 📄 ALT + Z = Quebra a linha
 📄 CTRL + J = Abrir o terminal/ Fechar o terminal
+
+============ COMANDOS NPM ============
+
+npm start -> starta o projeto
+
+npm run reset-project -> Reseta o projeto para ficar limpo
+
+npx create-expo-app@3 fokus ->criar um app react native com o nome fokus, na versão 3.
+
+============ COMPONENTES DO REACT NATIVE ============
+
+<View></View> -> Funciona como container "div". É obrigatória para outros componentes.
+<Text></Text> -> Funciona quando você vai utilizar textos. 
