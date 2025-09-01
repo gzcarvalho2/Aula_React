@@ -16,13 +16,22 @@
 
 ============ COMANDOS NPM ============
 
-npm start -> starta o projeto
+1. npx create-expo-app@3 fokus ->criar um app react native com o nome fokus, na versão 3.
+2. npm run reset-project -> Reseta o projeto para ficar limpo
+3. npm start -> starta o projeto
+4. npm run web -> inicializar o app no navegador
+5. npm install -> instala todas as dependencias necessarias para o projeto rodar
 
-npm run reset-project -> Reseta o projeto para ficar limpo
-
-npx create-expo-app@3 fokus ->criar um app react native com o nome fokus, na versão 3.
 
 ============ COMPONENTES DO REACT NATIVE ============
 
-<View></View> -> Funciona como container "div". É obrigatória para outros componentes.
-<Text></Text> -> Funciona quando você vai utilizar textos. 
+<View></View> -> Funciona como container "div". É obrigatória para outros componentes. É por padrão flex.
+<Text></Text> -> Funciona quando você vai utilizar textos.
+<image> -> Utilizado para renderizar imagens no projeto. 
+<Pressable></Pressable> -> Utilizado quando temos algo pressionável.
+
+============ FUNÇÕES E CLASSES UTILIZADAS NO REACT NATIVE ============
+
+1. require() -> Faz com que você consiga passar um caminho da img que está dentro do projeto.
+2. create() -> Utilizada quando você quer criar algo.
+StyleSheet -> Utilizado para criar um campo de estilização. 
